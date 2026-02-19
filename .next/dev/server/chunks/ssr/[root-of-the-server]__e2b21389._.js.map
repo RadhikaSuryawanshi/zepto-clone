@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 32, "column": 0}, "map": {"version":3,"sources":["file:///home/radha/Desktop/zepto-clone/src/app/%5Bcategory%5D/page.tsx"],"sourcesContent":["import { useRouter } from \"next/router\";\n\nexport default function products() {\n  const router = useRouter();\n  const { category } = router.query;\n  return <div>products</div>;\n}\n"],"names":[],"mappings":";;;;;AAAA;;;AAEe,SAAS;IACtB,MAAM,SAAS,IAAA,0QAAS;IACxB,MAAM,EAAE,QAAQ,EAAE,GAAG,OAAO,KAAK;IACjC,qBAAO,6WAAC;kBAAI;;;;;;AACd"}}]
+}

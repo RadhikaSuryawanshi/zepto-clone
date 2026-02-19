@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///home/radha/Desktop/zepto-clone/src/app/%5Bcategory%5D/page.tsx"],"sourcesContent":["\"use client\";\n\n\nexport default function products() {\n  const params = useParams();\n  return <div>products</div>;\n}\n"],"names":[],"mappings":";;;;;AAAA;;AAGe,SAAS;IACtB,MAAM,SAAS;IACf,qBAAO,6WAAC;kBAAI;;;;;;AACd"}}]
+}

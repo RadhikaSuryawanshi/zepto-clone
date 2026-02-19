@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 10, "column": 0}, "map": {"version":3,"sources":["file:///home/radha/Desktop/zepto-clone/src/providers/theme.tsx"],"sourcesContent":["\"use client\";\n\nimport type { ThemeProviderProps } from \"next-themes\";\nimport { ThemeProvider as NextThemesProvider } from \"next-themes\";\n\nexport function ThemeProvider({ children, ...props }: ThemeProviderProps) {\n  return <NextThemesProvider {...props}>{children}</NextThemesProvider>;\n}\n"],"names":[],"mappings":";;;;;AAGA;AAHA;;;AAKO,SAAS,cAAc,EAAE,QAAQ,EAAE,GAAG,OAA2B;IACtE,qBAAO,6WAAC,ySAAkB;QAAE,GAAG,KAAK;kBAAG;;;;;;AACzC"}},
+    {"offset": {"line": 33, "column": 0}, "map": {"version":3,"sources":["file:///home/radha/Desktop/zepto-clone/src/providers/QueryProvider.tsx"],"sourcesContent":["\"use client\";\nimport { QueryClient, QueryClientProvider } from \"@tanstack/react-query\";\n\nconst queryClient = new QueryClient();\n\nexport default function QueryProvider({\n  children,\n}: {\n  children: React.ReactNode;\n}) {\n  return (\n    <QueryClientProvider client={queryClient}>{children}</QueryClientProvider>\n  );\n}\n"],"names":[],"mappings":";;;;;AACA;AAAA;AADA;;;AAGA,MAAM,cAAc,IAAI,sQAAW;AAEpB,SAAS,cAAc,EACpC,QAAQ,EAGT;IACC,qBACE,6WAAC,8SAAmB;QAAC,QAAQ;kBAAc;;;;;;AAE/C"}}]
+}
